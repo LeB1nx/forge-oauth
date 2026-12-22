@@ -1,0 +1,16 @@
+{
+  "client_id": "https://leb1nx.github.io/forge-oauth/forge-client.json",
+  "client_name": "Forge (passerelle personnelle KN GAMES)",
+  "redirect_uris": [
+    "https://forge-vps.taild63147.ts.net:8443/api/passerelle/retour",
+    "http://127.0.0.1:4318/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
